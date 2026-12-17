@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electronics Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+/* Shows any script error as a red banner, so mistakes are easy to spot on a phone. */
+window.onerror=function(m,s,l){var d=document.createElement('div');
+ d.style.cssText='background:#c0392b;color:#fff;padding:.6rem 1rem;font:14px monospace;white-space:pre-wrap;position:relative;z-index:9';
+ d.textContent='Error: '+m+'\n'+String(s||'').split('/').pop()+':'+l;
+ function add(){document.body.insertBefore(d,document.body.firstChild)}
+ if(document.body)add();else document.addEventListener('DOMContentLoaded',add);};
+</script>
+</head>
+<body>
+<header>
+  <h1 id="ttl"></h1>
+  <div class="tools">
+    <button id="fm" aria-label="Smaller text">A−</button>
+    <button id="fp" aria-label="Larger text">A+</button>
+    <button id="th"></button>
+    <button id="lg"></button>
+  </div>
+  <div class="total"><span id="tl"></span><div class="bar"><i id="tb"></i></div><span id="tp"></span></div>
+</header>
+<div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
+
+<script src="course.js"></script>
+<script src="widgets.js"></script>
+<script src="figs.js"></script>
+<script src="chapters/ch1.js"></script>
+<script src="chapters/ch1-more.js"></script>
+<script src="chapters/ch2.js"></script>
+<script src="chapters/ch2-more.js"></script>
+<script src="chapters/ch3.js"></script>
+<script src="chapters/ch3-more.js"></script>
+<script src="chapters/ch4.js"></script>
+<!-- NEW CHAPTERS: add one script line here for each new chapter file (chapters/ch2.js, ch3.js ...), above app.js -->
+<script src="app.js"></script>
+</body>
+</html>
